@@ -1,0 +1,6 @@
+interface:
+  display_name: "Orchestrate Issues"
+  short_description: "Run issue workers with reviewer subagents"
+  default_prompt: "Use $orchestrate-issues to run a PRD issue queue with worker and reviewer subagents."
+policy:
+  allow_implicit_invocation: false
